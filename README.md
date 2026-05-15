@@ -20,7 +20,15 @@
 <h3 align="left">👩‍💻 About Me</h3>
 <div>
   <p style="text-align: justify; font-size: 16px; line-height: 1.5">
-    I work as a Full Stack developer and have some experience with PHP, JavaScript, and Java. I quite like developing web solutions that are reliable and can handle a good volume of accesses. I have familiarity with the creation of REST APIs and have already participated in projects using PHP, JavaScript, and Java. I also have knowledge in UI/UX, so I seek to create interfaces that are pleasant and easy to use for the user. This helps me to work with different technologies without major difficulties. I know relational and non-relational databases, I know how to apply automated tests, and I follow good development practices. I always try to be proactive, I communicate well with the team, and I like to work together, from planning to software delivery.
+    As a Lead Software Architect with a background in Physics, I bring an analytical and data-driven perspective to Software Engineering. I specialize in transforming complex business requirements into scalable, high-performance system architectures.
+
+
+
+My full-stack experience encompasses technical leadership and hands-on development, leveraging a robust ecosystem that includes Java, PHP, and Python in Linux environments, with expertise in performance optimization and continuous integration/continuous delivery (CI/CD) processes.
+
+
+
+I operate at the forefront of technology, ensuring that delivered solutions are robust, sustainable, and aligned with the organization's strategic objectives. If you are looking for technical leadership that combines scientific rigor with execution excellence, let's connect.
   </p>
 </div>
 
